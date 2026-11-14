@@ -6,8 +6,6 @@
   <meta name="theme-color" content="#06162C">
   <meta name="description" content="SP Talentos & Carreiras — consultoria estratégica de pessoas e desenvolvimento profissional.">
   <title>SP Talentos & Carreiras</title>
-  <link rel="icon" type="image/png" href="logo-sp-talentos.png">
-  <link rel="apple-touch-icon" href="logo-sp-talentos.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -618,8 +616,7 @@
       .hero-copy .hero-description{max-width:44ch;margin-inline:auto;font-size:clamp(1rem,1.45vw,1.1rem);line-height:1.6}
       .hero-copy .buttons{justify-content:center;margin-top:24px}
       .hero-copy .button{justify-content:center;min-height:50px;border-radius:999px;padding:9px 11px 9px 20px;font-size:.76rem}
-      .hero-copy .button b{display:none}
-      .hero-copy .button.primary{padding-inline:22px}
+      .hero-copy .button.primary b{display:grid;place-items:center;width:32px;height:32px;margin-left:4px;border-radius:50%;background:#06162C;color:#F5F2ED;font-size:.92rem}
       .hero-copy .button.secondary{padding-inline:22px;background:rgba(6,22,44,.24)}
       .hero-copy .button.secondary b{display:none}
       .js:not(.intro-ready) .hero-actions .button{opacity:0;transform:translate3d(0,14px,0)}
@@ -644,9 +641,7 @@
       .help-intro{min-height:100svh;padding-block:clamp(100px,12svh,150px)}
       .help-panel-header h3{font-size:clamp(2.5rem,6.5vw,4.5rem)}
       .help-panel-header p{max-width:60ch;margin-top:24px}
-      .steps-ready .difficulty-stage{height:420svh}
-      .steps-ready .difficulty-panel{opacity:var(--difficulty-opacity,0);transform:scale(var(--difficulty-scale,.18));border-radius:var(--difficulty-radius,28px);transition:none}
-      .steps-ready .difficulty-stage.is-expanded .difficulty-panel{opacity:var(--difficulty-opacity,0);transform:scale(var(--difficulty-scale,.18));border-radius:var(--difficulty-radius,28px)}
+      .steps-ready .difficulty-stage{height:580svh}
       .steps-ready .help-details{position:relative;top:auto;min-height:100svh;height:auto;margin-top:-55svh;padding:clamp(64px,8svh,96px) var(--page-gutter)}
       .help-details .help-container{display:block}
       .help-details .help-services{display:block}
@@ -654,24 +649,17 @@
       .help-details .help-link{margin-top:32px}
       .company-section{position:sticky;top:0;min-height:100svh}
       .help-companies{min-height:clamp(460px,62svh,620px)}
-      .help-companies:before{background-position:100% center}
-      .company-motion-ready .company-section .help-companies:before,.company-motion-ready .company-section .help-companies:after{clip-path:inset(0 var(--company-clip,100%) 0 0);transition:none}
-      .company-motion-ready .company-section .help-company-content{clip-path:inset(0 var(--company-content-clip,100%) 0 0);transition:none}
-      .about{grid-template-columns:1fr;gap:30px;min-height:100svh;padding-block:clamp(62px,8svh,94px)}
+      .help-companies:before{background-position:72% center}
+      .about{grid-template-columns:1fr;gap:30px;min-height:0;padding-block:clamp(62px,8svh,94px)}
       .about-media{justify-self:center;width:min(100%,390px)}
       .about-media img{position:static;width:100%;height:auto;max-height:none;aspect-ratio:4/5;object-fit:cover;object-position:center top}
       .about-media span{position:static;margin-top:10px}
       .about-copy{max-width:680px;margin-inline:auto}
       .about-copy h2{font-size:clamp(2.2rem,6vw,3.4rem)}
       .about-notes{grid-template-columns:repeat(2,minmax(0,1fr))}
-      .journey-expand-ready .about-hold{display:none;height:0}
-      .journey-expand-ready .journey-reveal-sequence{height:180svh}
-      .journey-expand-ready .journey-reveal-shell,.journey-expand-ready .journey-reveal-sequence.is-expanded .journey-reveal-shell{opacity:var(--journey-opacity,0);transform:scale(var(--journey-scale,.16));border-radius:var(--journey-radius,28px);transition:none}
-      .journey-expand-ready .journey-title-main,.journey-expand-ready .journey-reveal-content h2 em,.journey-expand-ready .journey-reveal-content p,.journey-expand-ready .journey-reveal-sequence.is-expanded .journey-title-main,.journey-expand-ready .journey-reveal-sequence.is-expanded .journey-reveal-content h2 em,.journey-expand-ready .journey-reveal-sequence.is-expanded .journey-reveal-content p{transition:none}
-      #atendimento .journey-reveal-content h2{font-size:clamp(2.5rem,5.6vw,3.6rem);line-height:1.04}
-      #atendimento .journey-reveal-content h2 em{font-size:inherit}
+      .journey-expand-ready .journey-reveal-sequence{height:220svh}
       .journey-expand-ready #atendimento .journey-stage{position:relative;top:auto;min-height:100svh;margin-top:-100svh;padding-bottom:clamp(180px,24svh,260px)}
-      .journey-expand-ready .final-call{position:relative;z-index:3;margin-top:0}
+      .journey-expand-ready .final-call{position:relative;z-index:3;margin-top:-20svh}
       #atendimento .journey-stage>img{object-position:42% center}
       #atendimento .journey-stage-intro h2{font-size:clamp(2.35rem,5.5vw,3.7rem)}
       #atendimento .journey-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 40px;margin-top:60px}
@@ -688,7 +676,6 @@
     @media(min-width:601px) and (max-width:1024px){
       .hero-copy h1{max-width:none;font-size:clamp(2.5rem,4.8vw,3.4rem)}
       .hero-copy .title-line{white-space:nowrap}
-      .help-companies:before{background-position:calc(100% + 14vw) center}
     }
     @media(min-width:601px) and (max-width:1024px) and (max-height:820px){
       .hero-copy{padding-top:clamp(330px,46svh,390px);padding-bottom:max(28px,calc(20px + env(safe-area-inset-bottom)))}
@@ -722,6 +709,7 @@
       .hero-copy .hero-description{max-width:36ch;font-size:.94rem;line-height:1.52}
       .hero-copy .buttons{flex-wrap:nowrap;justify-content:center;gap:9px;margin-top:20px}
       .hero-copy .button{flex:0 1 auto;min-height:48px;padding:8px 10px 8px 16px;font-size:.7rem;white-space:nowrap}
+      .hero-copy .button.primary b{width:31px;height:31px;margin-left:1px}
       .hero-copy .button.secondary{padding-inline:17px}
       .help-panel-header h3{font-size:clamp(2.35rem,9vw,3.35rem)}
       .help-panel-header p{font-size:1rem;line-height:1.6}
@@ -733,7 +721,7 @@
       .help-services ol{grid-template-columns:1fr;gap:0}
       .help-services li{min-width:0}
       .help-companies{min-height:clamp(480px,70svh,650px);padding:clamp(25px,7vw,38px);align-items:flex-end}
-      .help-companies:before{background-position:100% center}
+      .help-companies:before{background-position:75% center}
       .help-companies:after{background:linear-gradient(0deg,rgba(6,22,44,.97) 0%,rgba(6,22,44,.85) 38%,rgba(6,22,44,.08) 85%)}
       .help-company-content{max-width:38ch}
       .help-companies h3{font-size:clamp(2.25rem,9vw,3.3rem)}
@@ -748,8 +736,7 @@
       .about-notes section{padding:14px 0 0}
       .about-notes li{padding:6px 0;line-height:1.48}
       #atendimento .journey-reveal-content{padding:var(--page-gutter)}
-      #atendimento .journey-reveal-content h2{font-size:clamp(2rem,8.6vw,2.75rem);line-height:1.04}
-      #atendimento .journey-reveal-content h2 em{font-size:inherit}
+      #atendimento .journey-reveal-content h2{font-size:clamp(1.2rem,5.65vw,1.75rem)}
       #atendimento .journey-reveal-content p{max-width:38ch;margin-top:22px;font-size:clamp(.93rem,3.4vw,1.05rem);line-height:1.6}
       #atendimento .journey-stage{padding:clamp(68px,9svh,92px) var(--page-gutter)}
       #atendimento .journey-stage-intro h2{font-size:clamp(2.15rem,8vw,3rem)}
@@ -785,12 +772,8 @@
       .hero:before{background-size:cover,cover}
       .hero-copy{padding-top:max(240px,54svh)}
       .help-intro{padding-block:85px}
-      .steps-ready .difficulty-stage{height:480svh}
-      .company-motion-ready .company-hold{height:110svh}
-    }
-    @media(max-width:1024px) and (pointer:coarse){
-      html{scroll-behavior:auto}
-      body{touch-action:pan-y}
+      .steps-ready .difficulty-stage{height:640svh}
+      .company-motion-ready .company-hold{height:140svh}
     }
     @media(prefers-reduced-motion:reduce) and (max-width:900px){
       .steps-ready .difficulty-stage{height:auto}
@@ -858,8 +841,6 @@
     const root=document.documentElement;
     const loading=document.getElementById('loading'),bar=document.querySelector('.progress i'),introStatement=document.getElementById('introStatement');
     const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const mobileMotion=()=>window.matchMedia('(max-width:1024px)').matches;
-    const motionProgress=value=>Math.min(1,Math.max(0,value));
     function splitCharacters(line){
       const label=line.textContent.trim();
       line.setAttribute('aria-label',label);
@@ -912,17 +893,10 @@
       function updateCompanyReveal(){
         companyTicking=false;
         const rect=companySection.getBoundingClientRect();
-        if(mobileMotion()){
-          const progress=motionProgress((innerHeight*.78-rect.top)/(innerHeight*.68));
-          const contentProgress=motionProgress((progress-.24)/.76);
-          companySection.classList.remove('is-company-visible');
-          companySection.style.setProperty('--company-clip',`${(1-progress)*100}%`);
-          companySection.style.setProperty('--company-content-clip',`${(1-contentProgress)*100}%`);
-        }else{
-          const ready=rect.top<=1&&rect.bottom>=innerHeight-1;
-          if(ready)companySection.classList.add('is-company-visible');
-          else if(rect.top>=innerHeight)companySection.classList.remove('is-company-visible');
-        }
+        const compactLayout=window.matchMedia('(max-width:1024px)').matches;
+        const ready=compactLayout?rect.top<=innerHeight*.12&&rect.bottom>=innerHeight*.65:rect.top<=1&&rect.bottom>=innerHeight-1;
+        if(ready)companySection.classList.add('is-company-visible');
+        else if(rect.top>=innerHeight)companySection.classList.remove('is-company-visible');
       }
       function requestCompanyReveal(){if(!companyTicking){companyTicking=true;requestAnimationFrame(updateCompanyReveal)}}
       addEventListener('scroll',requestCompanyReveal,{passive:true});
@@ -933,33 +907,12 @@
     const journeySteps=document.querySelector('#atendimento .journey-steps');
     if(journeySequence&&!reduceMotion){
       root.classList.add('journey-expand-ready');
-      const journeyTitle=journeySequence.querySelector('.journey-title-main');
-      const journeyAccent=journeySequence.querySelector('h2 em');
-      const journeyCopy=journeySequence.querySelector('.journey-reveal-content p');
-      const setJourneyTextProgress=(element,progress)=>{
-        if(!element)return;
-        element.style.opacity=String(progress);
-        element.style.transform=`translate3d(0,${(1-progress)*18}px,0)`;
-      };
       let expansionTicking=false;
       function updateJourneyExpansion(){
         expansionTicking=false;
         const rect=journeySequence.getBoundingClientRect();
-        if(mobileMotion()){
-          const travel=Math.max(innerHeight*.6,rect.height-innerHeight);
-          const progress=motionProgress(-rect.top/travel);
-          journeySequence.classList.remove('is-expanded');
-          journeySequence.style.setProperty('--journey-opacity',String(motionProgress(progress*3)));
-          journeySequence.style.setProperty('--journey-scale',String(.16+.84*progress));
-          journeySequence.style.setProperty('--journey-radius',`${28*(1-progress)}px`);
-          setJourneyTextProgress(journeyTitle,motionProgress((progress-.48)/.18));
-          setJourneyTextProgress(journeyAccent,motionProgress((progress-.59)/.18));
-          setJourneyTextProgress(journeyCopy,motionProgress((progress-.7)/.2));
-        }else{
-          [journeyTitle,journeyAccent,journeyCopy].forEach(element=>{if(element){element.style.removeProperty('opacity');element.style.removeProperty('transform')}});
-          if(rect.top<=0&&rect.bottom>0)journeySequence.classList.add('is-expanded');
-          else if(rect.top>innerHeight*.18)journeySequence.classList.remove('is-expanded');
-        }
+        if(rect.top<=0&&rect.bottom>0)journeySequence.classList.add('is-expanded');
+        else if(rect.top>innerHeight*.18)journeySequence.classList.remove('is-expanded');
       }
       function requestJourneyExpansion(){if(!expansionTicking){expansionTicking=true;requestAnimationFrame(updateJourneyExpansion)}}
       addEventListener('scroll',requestJourneyExpansion,{passive:true});
@@ -1075,73 +1028,21 @@
         catch{element.classList.add('is-visible')}
       }else element.classList.add('is-visible');
     }
-    function resetWhisper(element){
-      if(!element)return;
-      delete element.dataset.whisperRevealed;
-      element.classList.remove('is-visible');
-      const words=[...element.querySelectorAll('.whisper-word')];
-      if(window.gsap&&words.length){
-        try{gsap.killTweensOf(words);gsap.set(words,{clearProps:'opacity,visibility,transform'})}catch{}
-      }
-    }
     if(!reduceMotion&&introTitle&&introCopy&&difficultyStage&&difficultyLines.length){
       [introTitle,introCopy,...difficultyLines].forEach(prepareWhisper);
       root.classList.add('steps-ready');
-      let introCopyTimer=0;
       function showIntro(){
+        if(introTitle.dataset.whisperRevealed)return;
         const rect=introTitle.getBoundingClientRect();
-        const visible=rect.top<innerHeight*.8&&rect.bottom>0;
-        if(visible&&!introTitle.dataset.whisperRevealed){
-          revealWhisper(introTitle);
-          clearTimeout(introCopyTimer);
-          introCopyTimer=setTimeout(()=>revealWhisper(introCopy),460);
-          if(!mobileMotion()){removeEventListener('scroll',showIntro);removeEventListener('resize',showIntro)}
-        }else if(mobileMotion()&&!visible&&(rect.bottom<=0||rect.top>=innerHeight)){
-          clearTimeout(introCopyTimer);
-          resetWhisper(introTitle);resetWhisper(introCopy);
-        }
+        if(rect.top<innerHeight*.8&&rect.bottom>0){revealWhisper(introTitle);setTimeout(()=>revealWhisper(introCopy),460);removeEventListener('scroll',showIntro);removeEventListener('resize',showIntro)}
       }
-      let stepsEnabled=false,activeStep=-1,difficultyRevealTimer=0;
-      function resetDifficulty(){
-        clearTimeout(difficultyRevealTimer);
-        stepsEnabled=false;activeStep=-1;
-        difficultyStage.classList.remove('is-expanded');
-        difficultyLines.forEach(line=>{line.classList.remove('is-active');resetWhisper(line)});
-      }
+      let stepsEnabled=false,activeStep=-1;
       function updateDifficultyStep(){
         const rect=difficultyStage.getBoundingClientRect();
         const revealStart=innerHeight*.65;
-        if(mobileMotion()){
-          const expansion=motionProgress((-rect.top-innerHeight*.12)/(innerHeight*.62));
-          difficultyStage.classList.remove('is-expanded');
-          difficultyStage.style.setProperty('--difficulty-opacity',String(motionProgress(expansion*3)));
-          difficultyStage.style.setProperty('--difficulty-scale',String(.18+.82*expansion));
-          difficultyStage.style.setProperty('--difficulty-radius',`${28*(1-expansion)}px`);
-          const outsideAbove=rect.top>=innerHeight*.55;
-          const outsideBelow=rect.bottom<=innerHeight*.2;
-          if(outsideAbove||outsideBelow){
-            if(stepsEnabled||activeStep!==-1)resetDifficulty();
-            return;
-          }
-          if(expansion<.86)return;
-          if(!stepsEnabled){
-            stepsEnabled=true;activeStep=0;
-            difficultyLines[0].classList.add('is-active');
-            revealWhisper(difficultyLines[0]);
-          }
-          const stepStart=innerHeight*.78;
-          const distance=Math.max(innerHeight,rect.height-innerHeight*1.78);
-          const progress=motionProgress((-rect.top-stepStart)/distance);
-          const index=Math.min(difficultyLines.length-1,Math.floor(progress*difficultyLines.length));
-          if(index===activeStep)return;
-          activeStep=index;
-          difficultyLines.forEach((line,i)=>line.classList.toggle('is-active',i===index));
-          revealWhisper(difficultyLines[index]);
-          return;
-        }
         if(!difficultyStage.classList.contains('is-expanded')&&rect.top<=-revealStart&&rect.bottom>innerHeight*.4){
           difficultyStage.classList.add('is-expanded');
-          difficultyRevealTimer=setTimeout(()=>{difficultyLines[0].classList.add('is-active');revealWhisper(difficultyLines[0]);activeStep=0;stepsEnabled=true},820);
+          setTimeout(()=>{difficultyLines[0].classList.add('is-active');revealWhisper(difficultyLines[0]);activeStep=0;stepsEnabled=true},820);
         }
         if(!stepsEnabled||rect.bottom<=0||rect.top>=innerHeight)return;
         const distance=Math.max(1,rect.height-innerHeight*2-revealStart);
@@ -1167,42 +1068,32 @@
       servicesCopy.style.setProperty('--word-stagger','32ms');
       let introComplete=false;
       const serviceItemsObserver=new IntersectionObserver(entries=>{
+        if(!introComplete)return;
         entries.forEach(entry=>{
-          if(!entry.isIntersecting){if(mobileMotion())entry.target.classList.remove('is-visible');return}
-          if(!introComplete)return;
+          if(!entry.isIntersecting)return;
           entry.target.classList.add('is-visible');
-          if(!mobileMotion())serviceItemsObserver.unobserve(entry.target);
+          serviceItemsObserver.unobserve(entry.target);
         });
       },{threshold:.12,rootMargin:'0px 0px -30px 0px'});
       serviceItems.forEach((item,index)=>{
         item.style.setProperty('--service-delay',`${[0,80,150,50,130,190][index]||0}ms`);
         serviceItemsObserver.observe(item);
       });
-      let servicesCopyTimer=0,servicesFinishTimer=0;
       const servicesIntroObserver=new IntersectionObserver(entries=>{
         entries.forEach(entry=>{
-          if(!entry.isIntersecting){
-            if(mobileMotion()){
-              clearTimeout(servicesCopyTimer);clearTimeout(servicesFinishTimer);introComplete=false;
-              resetWhisper(servicesTitle);resetWhisper(servicesCopy);
-              serviceItems.forEach(item=>item.classList.remove('is-visible'));
-            }
-            return;
-          }
+          if(!entry.isIntersecting)return;
           revealWhisper(servicesTitle);
-          clearTimeout(servicesCopyTimer);
-          servicesCopyTimer=setTimeout(()=>revealWhisper(servicesCopy),180);
+          setTimeout(()=>revealWhisper(servicesCopy),180);
           const copyWords=servicesCopy.querySelectorAll('.whisper-word').length;
           const copyFinish=180+450+Math.max(0,copyWords-1)*32+100;
-          clearTimeout(servicesFinishTimer);
-          servicesFinishTimer=setTimeout(()=>{
+          setTimeout(()=>{
             introComplete=true;
             serviceItems.forEach(item=>{
               const rect=item.getBoundingClientRect();
-              if(rect.top<innerHeight&&rect.bottom>0){item.classList.add('is-visible');if(!mobileMotion())serviceItemsObserver.unobserve(item)}
+              if(rect.top<innerHeight&&rect.bottom>0){item.classList.add('is-visible');serviceItemsObserver.unobserve(item)}
             });
           },copyFinish);
-          if(!mobileMotion())servicesIntroObserver.unobserve(entry.target);
+          servicesIntroObserver.unobserve(entry.target);
         });
       },{threshold:.15,rootMargin:'0px 0px -12% 0px'});
       servicesIntroObserver.observe(servicesTitle);
@@ -1212,17 +1103,17 @@
       const faq=document.querySelector('.faq');
       if(faq){
         const faqObserver=new IntersectionObserver(entries=>{
-          entries.forEach(entry=>{
-            faq.classList.toggle('is-wiped',entry.isIntersecting);
-            if(entry.isIntersecting&&!mobileMotion())faqObserver.disconnect();
-          });
+          if(entries.some(entry=>entry.isIntersecting)){
+            faq.classList.add('is-wiped');
+            faqObserver.disconnect();
+          }
         },{threshold:.12,rootMargin:'0px 0px -10% 0px'});
         faqObserver.observe(faq);
         const questionObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
           if(entry.isIntersecting){
             entry.target.classList.add('is-wiped');
-            if(!mobileMotion())questionObserver.unobserve(entry.target);
-          }else if(mobileMotion())entry.target.classList.remove('is-wiped');
+            questionObserver.unobserve(entry.target);
+          }
         }),{threshold:.12,rootMargin:'0px 0px -20px 0px'});
         faq.querySelectorAll('.accordion article').forEach(question=>questionObserver.observe(question));
         root.classList.add('faq-wipe-ready');
@@ -1231,7 +1122,7 @@
         '.about-media,.about-copy h2',
         '.contact-options'
       ];
-      const motionObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');if(!mobileMotion())motionObserver.unobserve(entry.target)}else if(mobileMotion())entry.target.classList.remove('is-visible')}),{threshold:.08,rootMargin:'0px 0px -25px 0px'});
+      const motionObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');motionObserver.unobserve(entry.target)}}),{threshold:.08,rootMargin:'0px 0px -25px 0px'});
       motionGroups.forEach(selector=>document.querySelectorAll(selector).forEach((element,index)=>{element.classList.add('motion-reveal');if(element.matches('h2'))element.classList.add('motion-text');element.style.setProperty('--reveal-delay',`${Math.min(index,3)*60}ms`);motionObserver.observe(element)}));
       root.classList.add('section-motion-ready');
     }
