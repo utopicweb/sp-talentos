@@ -6,6 +6,8 @@
   <meta name="theme-color" content="#06162C">
   <meta name="description" content="SP Talentos & Carreiras — consultoria estratégica de pessoas e desenvolvimento profissional.">
   <title>SP Talentos & Carreiras</title>
+  <link rel="icon" type="image/png" href="logo-sp-talentos.png">
+  <link rel="apple-touch-icon" href="logo-sp-talentos.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -485,7 +487,7 @@
     .company-about-sequence #atendimento{position:relative;z-index:2}
     .company-hold,.about-hold{display:none}
     .company-motion-ready .company-hold{display:block;height:65svh;background:#F5F2ED}
-    .journey-expand-ready .about-hold{display:block;height:100svh;background:#102B4B}
+    .journey-expand-ready .about-hold{display:none}
     .company-motion-ready .help-companies:before,.company-motion-ready .help-companies:after{clip-path:inset(0 100% 0 0);transition:clip-path .9s cubic-bezier(.23,1,.32,1)}
     .company-motion-ready .company-section.is-company-visible .help-companies:before,.company-motion-ready .company-section.is-company-visible .help-companies:after{clip-path:inset(0)}
     .company-motion-ready .help-company-content{clip-path:inset(0 100% 0 0);transition:clip-path .72s cubic-bezier(.23,1,.32,1) .2s}
@@ -530,10 +532,10 @@
     .about-notes li{padding:5px 0;border:0;font-size:.8rem;line-height:1.45}
     #atendimento.journey{z-index:2;padding:0;background:transparent}
     .journey-reveal-sequence{position:relative;z-index:1;background:#102B4B}
-    .journey-expand-ready .journey-reveal-sequence{margin-top:-100svh}
+    .journey-expand-ready .journey-reveal-sequence{margin-top:-100svh;background:transparent}
     .journey-reveal-shell{position:relative;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;height:100svh;overflow:hidden;background:#F5F2ED}
     .journey-expand-ready .journey-reveal-sequence{height:300svh}
-    .journey-expand-ready .journey-reveal-shell{position:sticky;top:0;opacity:0;transform:scale(.16);border-radius:28px;transition:opacity .15s ease-out,transform .95s cubic-bezier(.23,1,.32,1),border-radius .95s cubic-bezier(.23,1,.32,1)}
+    .journey-expand-ready .journey-reveal-shell{position:sticky;top:0;opacity:0;transform:scale(.18);border-radius:28px;transition:opacity .2s ease-out,transform .9s cubic-bezier(.23,1,.32,1),border-radius .9s cubic-bezier(.23,1,.32,1)}
     .journey-expand-ready .journey-reveal-sequence.is-expanded .journey-reveal-shell{opacity:1;transform:scale(1);border-radius:0}
     .journey-expand-ready .journey-title-main,.journey-expand-ready .journey-reveal-content h2 em,.journey-expand-ready .journey-reveal-content p{opacity:0;transform:translate3d(0,18px,0);transition:opacity .5s ease-out,transform .7s cubic-bezier(.23,1,.32,1)}
     .journey-expand-ready .journey-reveal-sequence.is-expanded .journey-title-main,.journey-expand-ready .journey-reveal-sequence.is-expanded .journey-reveal-content h2 em,.journey-expand-ready .journey-reveal-sequence.is-expanded .journey-reveal-content p{opacity:1;transform:translate3d(0,0,0)}
