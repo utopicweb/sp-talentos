@@ -777,6 +777,19 @@
       .steps-ready .difficulty-stage{height:640svh}
       .company-motion-ready .company-hold{height:140svh}
     }
+    @media(max-width:1024px){
+      .journey-expand-ready .journey-reveal-sequence{height:340svh}
+      .journey-reveal-shell{height:100dvh;min-height:100svh}
+      #atendimento .journey-reveal-content h2{font-size:clamp(2.15rem,5.4vw,3.4rem)}
+      #atendimento .journey-reveal-content h2 em{font-size:inherit}
+    }
+    @media(max-width:600px){
+      #atendimento .journey-reveal-content h2{font-size:clamp(1.55rem,6.7vw,2.25rem);line-height:1.12}
+      #atendimento .journey-reveal-content h2 em{font-size:inherit}
+      #atendimento .journey-reveal-content p{margin-top:26px;font-size:1rem;line-height:1.65}
+      .hero-actions .button{padding-inline:20px}
+      .hero-actions .button b,.help-link span[aria-hidden="true"]{display:none}
+    }
     @media(prefers-reduced-motion:reduce) and (max-width:900px){
       .steps-ready .difficulty-stage{height:auto}
       .steps-ready .help-details,.company-motion-ready .company-about-sequence .about,.journey-expand-ready #atendimento .journey-stage,.journey-expand-ready .final-call{margin-top:0}
