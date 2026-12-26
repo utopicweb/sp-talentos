@@ -806,6 +806,17 @@
       .hero:before{animation:none!important;transform:none!important}
       .js:not(.intro-ready) .hero-actions .button,.intro-ready .hero-actions .button{opacity:1;transform:none;transition:none}
     }
+    /* Rolagem normal: uma secao depois da outra, sem sobreposicao (26/12/2026) */
+    .hero,.steps-ready .help-intro,.steps-ready .help-details,.steps-ready .difficulty-panel,.company-section,.company-about-sequence .about,.journey-expand-ready .journey-reveal-shell,.journey-expand-ready #atendimento .journey-stage{position:relative!important;top:auto!important;margin-top:0!important}
+    .steps-ready .difficulty-stage,.journey-expand-ready .journey-reveal-sequence{height:auto!important;margin-top:0!important;pointer-events:auto!important}
+    .steps-ready .difficulty-panel,.journey-expand-ready .journey-reveal-shell{height:auto!important;min-height:100svh;opacity:1!important;transform:none!important;border-radius:0!important}
+    .journey-expand-ready .final-call{margin-top:0!important}
+    .services-hold,.company-hold,.about-hold,.journey-stack-hold{display:none!important}
+    .steps-ready .help-difficulties{grid-template-columns:repeat(2,minmax(0,1fr));place-items:center;height:auto}
+    .steps-ready .help-difficulties li{grid-area:auto;max-width:26ch;text-align:left;font-size:clamp(1.55rem,2.4vw,2.8rem);opacity:1!important;transform:none!important}
+    @media(max-width:600px){.steps-ready .help-difficulties{grid-template-columns:1fr}.steps-ready .help-difficulties li{font-size:clamp(1.45rem,5.5vw,2rem)}}
+    .journey-expand-ready .journey-title-main,.journey-expand-ready .journey-reveal-content h2 em,.journey-expand-ready .journey-reveal-content p{opacity:1!important;transform:none!important}
+    .company-motion-ready .help-companies:before,.company-motion-ready .help-companies:after,.company-motion-ready .help-company-content{clip-path:none!important}
   </style>
 </head>
 <body>
